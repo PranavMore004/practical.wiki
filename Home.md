@@ -3,11 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Portfolio</title>
 </head>
 <body>
   <header>
-    <h1>Your Name</h1>
+    <h1>Pranav More</h1>
     <p>Web Developer | Designer | Learner</p>
     <nav>
       <a href="#about">About</a>
@@ -49,7 +48,7 @@
   <section id="contact">
     <h2>Contact Me</h2>
     <p>Email: your.email@example.com</p>
-    <p>LinkedIn: <a href="#">linkedin.com/in/yourprofile</a></p>
+    <p>LinkedIn: <a href="#">linkedin.com/in/profile</a></p>
   </section>
 
   <footer>
